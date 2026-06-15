@@ -1,8 +1,14 @@
 {
   "name": "claudecode-screenshot",
   "description": "Drag to capture a screen region, annotate it, and load the result directly into Claude Code.",
+  "version": "1.0.0",
   "author": {
     "name": "yancx1998",
-    "url": "https://github.com/yancx1998"
-  }
+    "email": "ycx2645597979@gmail.com"
+  },
+  "homepage": "https://github.com/yancx1998/claudecode-screenshot",
+  "repository": "https://github.com/yancx1998/claudecode-screenshot",
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": ["screenshot", "screen capture", "annotation", "visual", "region select"]
 }
